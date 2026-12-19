@@ -3,7 +3,7 @@
 <div>Hi, I'm Clare - Full-stack web developer.</div>
 
 </br>
-<p>My work focuses on creating accessible, scalable, and maintainable solutions using React, Typescript and Next.js. Across the projects featured here, you'll find examples of component-driven frontend development, API design and integration, authentication, data modelling, validation strategies, and robust backend architecture built with Node.js, Express, Prisma ORM, and PostgreSQL to create engaging full stack applications.</p>
+<p>My work focuses on creating accessible, scalable, and maintainable solutions using React, Typescript and Next.js. Across the projects featured here, you'll find examples of component-driven frontend development, API design and integration, authentication, data modelling, validation strategies, and robust backend architecture built with PHP, Laravel and PostgreSQL to create engaging full stack applications.</p>
 
 </br>
 <p>This portfolio highlights a selection of projects that demonstrate both my frontend expertise and growing full stack capabilities.</p>
@@ -13,7 +13,66 @@
 <h1>Featured projects</h1>
 
 </br>
-<h2>Task manager</h2>
+<h2>Chirper - Full stack social media application</h2>
+
+<p>Chirper is a full-stack web application inspired by social media platforms, allowing users to register, log in and create, view, edit and delete short-form posts (Chirps). The application uses a decoupled architecture, with a Next.js frontend communicating with a separate Laravel REST API backend. It incorporates session-based authentication, database-driven CRUD functionality, server-side rendering and interactive client-side features, with a strong emphasis on responsive design, accessibility, validation and user experience.</p>
+
+</br>
+<img src="./assets/chirper.gif" width="450" alt="Example of Chirper social media application">
+</br>
+
+<h3>Project repository links:</h3> 
+<p>Frontend: https://github.com/NorthernWolf22/chirper-fe.git</p>
+<p>Backend: https://github.com/NorthernWolf22/chirper-be.git</p>
+
+<h3>Tech stack:</h3>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?logo=framer&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?logo=neon&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+
+<h3>Frontend skills demonstrated:</h3> 
+<ul>
+  <li><p><strong>App Router and Dynamic Routing - </strong>Implemented file-system routing, dynamic Chirp pages and nested edit routes using the Next.js App Router.</p></li> 
+  <li><p><strong>Server and Client Components - </strong>Used Server Components for server-side data fetching and rendering, alongside Client Components for interactive features and browser-side functionality.</p></li> 
+  <li><p><strong>REST API Integration - </strong>Integrated the Laravel backend using asynchronous fetch requests, handling API responses, authentication and CRUD operations.</p></li> 
+  <li><p><strong>Authentication State Management - </strong>Implemented React Context to manage and share authenticated user information and authentication methods throughout the application.</p></li> 
+  <li><p><strong>Cookie-Based Authentication - </strong>Integrated Laravel Sanctum session authentication, including CSRF cookie retrieval and secure credential handling for state-changing requests.</p></li> 
+  <li><p><strong>Form Handling and Validation - </strong>Developed controlled forms with Zod schemas for runtime validation, field-specific error feedback and TypeScript type inference.</p></li> 
+  <li><p><strong>Error and Loading States - </strong>Implemented global and route-specific error boundaries, loading interfaces and contextual not-found pages to handle different application states.</p></li> 
+  <li><p><strong>Pagination - </strong>Implemented paginated Chirp feeds with numbered navigation, including handling invalid page requests.</p></li> 
+  <li><p><strong>Accessibility - </strong>Incorporated keyboard navigation, focus management, focus trapping, focus restoration and appropriate accessibility attributes across interactive components. Accessible colour contrasting and semantic markup are used throughout and all forms provide accessible feedback for unsuccessful submissions.</p></li> 
+  <li><p><strong>Animations and Transitions - </strong>Used Motion to introduce animations, image transitions and staggered Chirp feed animations.</p></li> 
+  <li><p><strong>Responsive Design - </strong>Created responsive layouts and navigation, adapting the interface for desktop and mobile devices.</p></li>
+</ul>
+
+<h3>Backend skills demonstrated</h3>
+<ul>
+  <li><p><strong>RESTful API Development - </strong>Designed and implemented API endpoints for user registration, login, logout and Chirp CRUD operations.</p></li>
+  <li><p><strong>Session-Based Authentication - </strong>Integrated Laravel Sanctum to provide cookie-based authentication, session management and protection for authenticated API endpoints.</p></li>
+  <li><p><strong>CSRF and CORS Configuration - </strong>Configured stateful API requests, CSRF protection and cross-origin resource sharing to support secure communication with the separate Next.js frontend.</p></li>
+  <li><p><strong>Eloquent ORM - </strong>Used Laravel's Eloquent ORM to retrieve, create, update and delete database records.</p></li>
+  <li><p><strong>Database Relationships - </strong>Implemented one-to-many relationships between users and Chirps, ensuring each Chirp is associated with its author.</p></li>
+  <li><p><strong>Database Migrations - </strong>Defined database schemas, foreign key constraints and cascading deletes using Laravel migrations.</p></li>
+  <li><p><strong>Request Validation - </strong>Implemented server-side validation for authentication and Chirp requests, returning structured validation errors and appropriate HTTP status codes.</p></li>
+  <li><p><strong>Authorisation and Policies - </strong>Used Laravel policies and Gate authorisation to ensure users can only edit or delete their own Chirps.</p></li>
+  <li><p><strong>API Resources - </strong>Created Laravel API resources to transform Eloquent models into structured JSON responses and control the data exposed to the frontend.</p></li>
+  <li><p><strong>Pagination and Eager Loading - </strong>Implemented paginated Chirp collections and eager loading of associated user data to reduce unnecessary database queries.</p></li>
+  <li><p><strong>HTTP Responses and Error Handling - </strong>Handled successful requests, validation failures, unauthorised access and missing resources using appropriate JSON responses and HTTP status codes.</p></li>
+</ul>
+
+<!-- <h2>Task manager</h2>
 
 <p>This repository contains a full-stack task management application built with Next.js, React and TypeScript, with a Node.js and Express REST API backed by PostgreSQL via Prisma ORM and Neon. The application features user registration, JWT authentication and secure, user-specific task management through a responsive, component-based UI. It demonstrates type-safe API integration, Zod form validation, reusable React components, and structured backend architecture with protected routes, middleware and consistent error handling.</p>
 
@@ -53,7 +112,7 @@
   <li>Designed a PostgreSQL database schema using Prisma ORM, with primary and foreign keys, relationships, unique constraints and Prisma-generated TypeScript types</li>
   <li>Built form fields using semantic HTML, appropriate ARIA attributes, colour contrast considerations and clear validation and submission feedback</li>
   <li>Implemented dynamic routes, client-side navigation with `Link`, page metadata and custom not-found handling</li>
-</ul>
+</ul> -->
 
 </br>
 </br>
