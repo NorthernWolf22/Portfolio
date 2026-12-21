@@ -3,7 +3,7 @@
 <div>Hi, I'm Clare - Full-stack web developer.</div>
 
 </br>
-<p>My work focuses on creating accessible, scalable, and maintainable solutions using React, Typescript and Next.js. Across the projects featured here, you'll find examples of component-driven frontend development, API design and integration, authentication, data modelling, validation strategies, and robust backend architecture built with Node.js, Express, Prisma ORM, and PostgreSQL to create engaging full stack applications.</p>
+<p>My work focuses on creating accessible, scalable, and maintainable solutions using React, Typescript and Next.js. Across the projects featured here, you'll find examples of component-driven frontend development, API design and integration, authentication, data modelling, validation strategies, and robust backend architecture built with PHP, Laravel and PostgreSQL to create engaging full stack applications.</p>
 
 </br>
 <p>This portfolio highlights a selection of projects that demonstrate both my frontend expertise and growing full stack capabilities.</p>
@@ -13,7 +13,47 @@
 <h1>Featured projects</h1>
 
 </br>
-<h2>Task manager</h2>
+<h2>Chirper - Full stack social media application</h2>
+
+<p>Chirper is a full-stack web application inspired by social media platforms, allowing users to register, log in and create, view, edit and delete short-form posts (Chirps). The application uses a decoupled architecture, with a Next.js frontend communicating with a separate Laravel REST API backend. It incorporates session-based authentication, database-driven CRUD functionality, server-side rendering and interactive client-side features, with a strong emphasis on responsive design, accessibility, validation and user experience.</p>
+
+</br>
+<img src="./assets/chirper.gif" width="450" alt="Example of Chirper social media application">
+</br>
+
+<h3>Project repository links:</h3> 
+<p>Frontend: https://github.com/NorthernWolf22/chirper-fe.git</p>
+<p>Backend: https://github.com/NorthernWolf22/chirper-be.git</p>
+
+<h3>Tech stack:</h3>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?logo=framer&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?logo=neon&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+
+<h3>Skills demonstrated:</h3>
+<ul>
+  <li><p><strong>Full-Stack Development - </strong>Designed and developed a decoupled application using Next.js and Laravel, integrating a React frontend with a RESTful API backend.</p></li>
+  <li><p><strong>Authentication and Security - </strong>Implemented secure session-based authentication using Laravel Sanctum, including cookie handling, CSRF protection and access control.</p></li>
+  <li><p><strong>Data Management - </strong>Developed CRUD functionality, relational database structures and API integration using Laravel, Eloquent ORM and PostgreSQL.</p></li>
+  <li><p><strong>Type Safety and Validation - </strong>Applied TypeScript and Zod for frontend type safety and validation, alongside independent server-side validation in Laravel.</p></li>
+  <li><p><strong>Accessible User Interface Development - </strong>Created responsive, accessible interfaces with semantic markup, keyboard navigation, focus management and clear user feedback.</p></li>
+  <li><p><strong>Modern Frontend Development - </strong>Applied Next.js routing, Server and Client Components, React state management and Motion animations to create an interactive user experience.</p></li> 
+</ul>
+
+
+<!-- <h2>Task manager</h2>
 
 <p>This repository contains a full-stack task management application built with Next.js, React and TypeScript, with a Node.js and Express REST API backed by PostgreSQL via Prisma ORM and Neon. The application features user registration, JWT authentication and secure, user-specific task management through a responsive, component-based UI. It demonstrates type-safe API integration, Zod form validation, reusable React components, and structured backend architecture with protected routes, middleware and consistent error handling.</p>
 
@@ -53,7 +93,7 @@
   <li>Designed a PostgreSQL database schema using Prisma ORM, with primary and foreign keys, relationships, unique constraints and Prisma-generated TypeScript types</li>
   <li>Built form fields using semantic HTML, appropriate ARIA attributes, colour contrast considerations and clear validation and submission feedback</li>
   <li>Implemented dynamic routes, client-side navigation with `Link`, page metadata and custom not-found handling</li>
-</ul>
+</ul> -->
 
 </br>
 </br>
