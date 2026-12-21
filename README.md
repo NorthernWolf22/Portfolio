@@ -42,35 +42,16 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
-<h3>Frontend skills demonstrated:</h3> 
+<h3>Skills demonstrated:</h3>
 <ul>
-  <li><p><strong>App Router and Dynamic Routing - </strong>Implemented file-system routing, dynamic Chirp pages and nested edit routes using the Next.js App Router.</p></li> 
-  <li><p><strong>Server and Client Components - </strong>Used Server Components for server-side data fetching and rendering, alongside Client Components for interactive features and browser-side functionality.</p></li> 
-  <li><p><strong>REST API Integration - </strong>Integrated the Laravel backend using asynchronous fetch requests, handling API responses, authentication and CRUD operations.</p></li> 
-  <li><p><strong>Authentication State Management - </strong>Implemented React Context to manage and share authenticated user information and authentication methods throughout the application.</p></li> 
-  <li><p><strong>Cookie-Based Authentication - </strong>Integrated Laravel Sanctum session authentication, including CSRF cookie retrieval and secure credential handling for state-changing requests.</p></li> 
-  <li><p><strong>Form Handling and Validation - </strong>Developed controlled forms with Zod schemas for runtime validation, field-specific error feedback and TypeScript type inference.</p></li> 
-  <li><p><strong>Error and Loading States - </strong>Implemented global and route-specific error boundaries, loading interfaces and contextual not-found pages to handle different application states.</p></li> 
-  <li><p><strong>Pagination - </strong>Implemented paginated Chirp feeds with numbered navigation, including handling invalid page requests.</p></li> 
-  <li><p><strong>Accessibility - </strong>Incorporated keyboard navigation, focus management, focus trapping, focus restoration and appropriate accessibility attributes across interactive components. Accessible colour contrasting and semantic markup are used throughout and all forms provide accessible feedback for unsuccessful submissions.</p></li> 
-  <li><p><strong>Animations and Transitions - </strong>Used Motion to introduce animations, image transitions and staggered Chirp feed animations.</p></li> 
-  <li><p><strong>Responsive Design - </strong>Created responsive layouts and navigation, adapting the interface for desktop and mobile devices.</p></li>
+  <li><p><strong>Full-Stack Development - </strong>Designed and developed a decoupled application using Next.js and Laravel, integrating a React frontend with a RESTful API backend.</p></li>
+  <li><p><strong>Authentication and Security - </strong>Implemented secure session-based authentication using Laravel Sanctum, including cookie handling, CSRF protection and access control.</p></li>
+  <li><p><strong>Data Management - </strong>Developed CRUD functionality, relational database structures and API integration using Laravel, Eloquent ORM and PostgreSQL.</p></li>
+  <li><p><strong>Type Safety and Validation - </strong>Applied TypeScript and Zod for frontend type safety and validation, alongside independent server-side validation in Laravel.</p></li>
+  <li><p><strong>Accessible User Interface Development - </strong>Created responsive, accessible interfaces with semantic markup, keyboard navigation, focus management and clear user feedback.</p></li>
+  <li><p><strong>Modern Frontend Development - </strong>Applied Next.js routing, Server and Client Components, React state management and Motion animations to create an interactive user experience.</p></li> 
 </ul>
 
-<h3>Backend skills demonstrated</h3>
-<ul>
-  <li><p><strong>RESTful API Development - </strong>Designed and implemented API endpoints for user registration, login, logout and Chirp CRUD operations.</p></li>
-  <li><p><strong>Session-Based Authentication - </strong>Integrated Laravel Sanctum to provide cookie-based authentication, session management and protection for authenticated API endpoints.</p></li>
-  <li><p><strong>CSRF and CORS Configuration - </strong>Configured stateful API requests, CSRF protection and cross-origin resource sharing to support secure communication with the separate Next.js frontend.</p></li>
-  <li><p><strong>Eloquent ORM - </strong>Used Laravel's Eloquent ORM to retrieve, create, update and delete database records.</p></li>
-  <li><p><strong>Database Relationships - </strong>Implemented one-to-many relationships between users and Chirps, ensuring each Chirp is associated with its author.</p></li>
-  <li><p><strong>Database Migrations - </strong>Defined database schemas, foreign key constraints and cascading deletes using Laravel migrations.</p></li>
-  <li><p><strong>Request Validation - </strong>Implemented server-side validation for authentication and Chirp requests, returning structured validation errors and appropriate HTTP status codes.</p></li>
-  <li><p><strong>Authorisation and Policies - </strong>Used Laravel policies and Gate authorisation to ensure users can only edit or delete their own Chirps.</p></li>
-  <li><p><strong>API Resources - </strong>Created Laravel API resources to transform Eloquent models into structured JSON responses and control the data exposed to the frontend.</p></li>
-  <li><p><strong>Pagination and Eager Loading - </strong>Implemented paginated Chirp collections and eager loading of associated user data to reduce unnecessary database queries.</p></li>
-  <li><p><strong>HTTP Responses and Error Handling - </strong>Handled successful requests, validation failures, unauthorised access and missing resources using appropriate JSON responses and HTTP status codes.</p></li>
-</ul>
 
 <!-- <h2>Task manager</h2>
 
